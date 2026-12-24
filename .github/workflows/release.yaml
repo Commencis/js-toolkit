@@ -37,7 +37,7 @@ jobs:
 
       - name: Create Release Pull Request or Publish
         id: changesets
-        uses: changesets/action@v2.1.2
+        uses: changesets/action@v2.2.0
         with:
           pr-title: 'ci(release): version packages'
           commit-message: 'ci(release): version packages'
